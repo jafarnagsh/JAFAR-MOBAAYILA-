@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="om">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JAFAR MOBAAYILAA</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f7fb;color:#18202a}
+header{background:#1565c0;color:white;padding:24px 18px;text-align:center}
+h1{margin:0 0 8px} .phone{font-size:16px}
+main{max-width:720px;margin:auto;padding:16px}
+button{width:100%;padding:15px;margin:8px 0;border:0;border-radius:12px;background:white;box-shadow:0 2px 8px #0002;text-align:left;font-size:16px;cursor:pointer}
+button:focus{outline:3px solid #90caf9}
+.small{font-size:13px;color:#52606d}
+.diagram{background:#101827;color:#e8f1ff;padding:14px;border-radius:12px;overflow-x:auto;font-family:monospace;white-space:pre;line-height:1.5}
+.note{background:#fff8e1;border-left:4px solid #f9a825;padding:12px;border-radius:8px;margin:12px 0}
+article{background:white;padding:18px;border-radius:14px;line-height:1.65;white-space:pre-wrap}
+.back{background:#1565c0;color:white;text-align:center}
+</style>
+</head>
+<body>
+<header><h1>JAFAR MOBILE REPAIR LEARNING APP</h1><div class="phone">Jafar Mobile Solution • 0917106465</div><div class="small" style="color:#eaf3ff">Afaan Oromoo • English</div></header>
+<main id="app">
+<button onclick="show('ch1')">📚 Boqonnaa 1 — Hardware fi Software</button>
+<button onclick="show('ch2')">🔧 Boqonnaa 2 — Motherboard</button>
+<button onclick="show('ch3')">📏 Boqonnaa 3 — Multimeter fi DC Voltage</button>
+<button onclick="show('ch4')">⚡ Boqonnaa 4 — Short Circuit Qorachuu</button>
+<button onclick="show('ch5')">🧩 Boqonnaa 5 — Capacitor, Diode, Coil fi Resistor</button>
+<button onclick="show('ch6')">💡 Boqonnaa 6 — No Display fi Backlight</button>
+<button onclick="show('ch7')">🔌 Boqonnaa 7 — Charging fi Power</button>
+<button onclick="show('diagrams')">🗺️ Board Diagram fi Silk</button>
+<button onclick="show('boardmap')">🧭 Motherboard Graphics — Component Location</button>
+<button onclick="show('shortflow')">🔍 Short Circuit — Tartiiba Qorannoo</button>
+<button onclick="show('voltage')">📊 DC Voltage — Input fi Output</button>
+<button onclick="show('icdiag')">🔌 IC fi Circuit Diagrams</button>
+<button onclick="show('q')">📝 Gaaffilee Of-qorannoo</button>
+</main>
+<script>
+const data={
+ch1:`BOQONNAA 1: GARAAGARUMMAA HARDWARE FI SOFTWARE
+
+1.1 Seensa
+Mobaayilaan meeshaa elektirooniksii odeeffannoo fudhachuu, kuusuu, adeemsisuu fi qunnamtii namaa gargaaru dha. Mobaayilaan akka sirriitti hojjetuuf wantoonni lama ijoo barbaachisoo dha: Hardware fi Software.
+
+1.2 Hardware
+Hardware jechuun qaamolee mobaayilaa kanneen harkaan tuquu fi ijaan arguu dandeenyu jechuudha.
+
+Fakkeenya:
+Motherboard, CPU/Processor, RAM, Storage, Battery, Display/Screen, Touchscreen, Charging Port, Camera, Speaker, Microphone fi IC.
+
+1.3 Software
+Software jechuun sagantaalee fi ajajawwan mobaayilaa keessatti hojjetan, kanneen qaama meeshaa to'anii hojii akka raawwatu godhan jechuudha.
+
+Fakkeenya:
+Android, iOS, Application, Firmware, Bootloader, Drivers fi Recovery Mode.
+
+1.4 Garaagarummaa
+Hardware qaama harkaan tuquu dandeenyu; Software sagantaa fi ajaja tuquu hin dandeenye.
+
+1.5 Rakkoo
+Hardware: screen hin mul'atu, rakkoo screen, connector, backlight ykn motherboard.
+Software: logo irratti dhaabbata, restart godha ykn application hin banamu.
+
+1.6 Akkaataa rakkoo adda baasuu
+Mobaayilaa ilaali; mallattoo rakkoo barreessi; humna fi voltage safari; software yoo shakkame boot mode ykn tool sirreessaa fayyadami; qaama tokko jijjiiruu dura rakkoo isaa mirkaneessi.`,
+ch2:`BOQONNAA 2: QAAMOLEE MOTHERBOARDII FI HOJII ISAANII
+
+2.1 Seensa
+Motherboardiin qaama ijoo mobaayilaa ti. CPU, RAM, Storage, Power IC, Charging IC, coil, capacitor, resistor fi connector hedduun irratti argamu.
+
+2.2 Motherboard
+Motherboard jechuun boordii elektirooniksii qaamolee mobaayilaa walitti qabu dha. Track ykn line humnaa fi mallattoo elektirikii qaama tokko irraa gara qaama biraatti geessa.
+
+2.3 CPU/Processor
+CPU ajaja software raawwata, odeeffannoo adeemsisa, hojii application fi sirna hojii qindeessa.
+
+2.4 RAM fi Storage
+RAM odeeffannoo yeroo gabaabaa keessatti hojii irra jiru kuusa. Storage faayilota, suuraa, viidiyoo, application fi sirna hojii kuusa.
+
+2.5 Power IC
+Power IC humna baatirii irraa dhufu qooda, to'ata, gara qaamolee adda addaatti dabarsa.
+
+2.6 Charging IC fi Charging Port
+Charging Port bakka charger itti seenu dha. Charging IC immoo adeemsa chaarjii to'ata.
+
+2.7 Coil, Diode, Capacitor fi Resistor
+Coil circuit boost keessatti voltage ol kaasuu danda'a. Diode elektirikii kallattii tokkoon dabarsa. Capacitor humna elektirikii yeroo gabaabaa kuusa fi voltage tasgabbeessa. Resistor current daangessa ykn voltage qooda.
+
+2.8 Backlight Circuit
+Backlight ifa screen LCD ti. Boost IC, coil, diode, capacitor fi LED backlight keessatti argamuu danda'u.
+
+2.9 Connector fi Flex
+Connector qaama tokko gara qaama biraatti walqunnamsiisa. Flex cable screen, charging board, camera ykn qaama biraa motherboard waliin walqunnamsiisa.
+
+2.10 Qorannoo motherboardii
+Battery voltage safari; short circuit yoo shakkame qoradhu; input fi output voltage safari; schematic ykn boardview yoo jiraate fayyadami.
+
+2.11 Nageenya
+Short circuit irraa of eegi. Humna sirrii hin qabne hin galchin. Soldering iron fi hot air sirnaan fayyadami.`,
+
+ch3:`BOQONNAA 3: MULTIMETER FI DC VOLTAGE
+
+3.1 Multimeter maal dha?
+Multimeter meeshaa voltage, resistance fi continuity qorachuuf gargaaru dha.
+
+3.2 Probe fi mode
+Probe gurraacha COM keessa galchi. Probe diimaa VΩ keessa galchi yeroo voltage, resistance ykn continuity safartu. DC voltage safaruuf V⎓ filadhu.
+
+3.3 Continuity
+Continuity mode karaa elektirikii walitti fufaa ta'e qorata. Board humna irraa citee fi battery irraa adda baafamee jiraachuu mirkaneessi. Beep qofti short mirkaneessa miti.
+
+3.4 DC Voltage safaruu
+Ground sirrii filadhu; probe gurraacha ground irratti kaa'i; diimaa bakka qorattu kaa'i. Input fi output adda addaan safari; reading barreessi; schematic model sirrii waliin madaali.
+
+NAGEENYA: Probe walitti hin tuqin. Current mode irratti probe akka voltage probe hin fayyadamin.`,
+ch4:`BOQONNAA 4: SHORT CIRCUIT QORACHUU
+
+4.1 Short circuit maal dha?
+Short jechuun karaa elektirikii hin yaadamne keessatti resistance baay'ee gadi-aanaa uumamuu dha.
+
+4.2 Tartiiba qorannoo
+1. Charger fi battery adda baasi.
+2. Board irratti bishaan, gubachuu ykn miidhaa ijaan ilaali.
+3. Multimeter continuity ykn resistance mode filadhu.
+4. Ground fi power line qoradhu.
+5. Reading barreessi; schematic/boardview model sirrii waliin mirkaneessi.
+
+4.3 Beep fi short
+Capacitor parallel ta'anii circuit irratti waan jiranef beep yeroo gabaabaa dhaga'amuu danda'a. Beep qofti short mirkaneessa miti. Resistance, diode mode fi schematic waliin madaali.
+
+Voltage injection ykn current guddaa fayyadamuun yoo muuxannoo hin qabne hin yaalin.`,
+ch5:`BOQONNAA 5: CAPACITOR, DIODE, COIL FI RESISTOR
+
+5.1 Capacitor (C)
+Humna elektirikii kuusa, noise hir'isa, voltage tasgabbeessuuf gargaara.
+
+5.2 Diode (D)
+Current kallattii tokkoon dabarsuuf tajaajila. Diode mode keessatti kallattii lamaanuu madaali.
+
+5.3 Coil / Inductor (L)
+Energy magnetic field keessatti kuusa; power converter fi boost circuit keessatti argama. Continuity qabaachuun isaa qofti short ta'uu hin mirkaneessu.
+
+5.4 Resistor (R)
+Current daangessa ykn voltage qooda. Resistance safaruuf board humna irraa citee jiraachuu qaba.
+
+Silk: C = Capacitor; D = Diode; L = Coil; R = Resistor; U = IC; Q = Transistor/MOSFET.`,
+ch6:`BOQONNAA 6: NO DISPLAY FI BACKLIGHT
+
+6.1 Mallattoolee adda baasuu
+Bilbilli boot godhaa? Sagalee ykn vibration qaba? Suuraan screen irratti dukkana keessa xiqqoo mul'ataa? Screen fi flex irratti miidhaa ilaali.
+
+6.2 Tartiiba qorannoo
+1. Connector screen sirriitti taa'uu mirkaneessi.
+2. Screen beekamaa-gaarii (known-good) waliin qoradhu.
+3. Battery fi power rails qoradhu.
+4. Suuraan jiraatee ifni hin jirre yoo ta'e backlight circuit qoradhu.
+5. Schematic model sirrii irraa input, output fi enable line hordofi.
+
+6.3 Backlight
+LCD backlight circuit keessatti boost IC, coil, diode, capacitor fi LED backlight argamuu danda'u. Design model hunda keessatti tokko miti.
+
+OF EEGADHU: Voltage backlight olka'aa ta'uu danda'a. Probe short hin godhin.`,
+ch7:`BOQONNAA 7: CHARGING FI POWER
+
+7.1 Charging path
+Charger → Charging port → Protection/filter components → Charging IC/Power management → Battery. Tartiibni kun model irratti garaagarummaa qabaachuu danda'a.
+
+7.2 Qorannoo charging
+1. Charger fi cable gaarii ta'een qoradhu.
+2. Port keessatti xurii ykn miidhaa ilaali.
+3. Battery voltage fi connector qoradhu.
+4. Port irratti input voltage mirkaneessi.
+5. Charging IC fi battery path schematic model sirrii irratti hordofi.
+
+7.3 Power diagnosis
+Bilbilli hin banamne yoo ta'e battery, connector, power key line, input rails fi PMIC irratti qorannoo tartiibaa godhi. Component jijjiiruu dura sababaa rakkoo mirkaneessi.
+
+Hubachiisa: Voltage sirrii model fi operating condition irratti hundaa'a; lakkoofsa tokko model hundaaf hin fayyadamin.`,
+diagrams:`BOARD DIAGRAM FI SILK
+
+FAKKII WALIIGALAA MOTHERBOARD (model tokko miti)
+
++--------------------------------------------------+
+|                 MOTHERBOARD                      |
+|                                                  |
+|   [PMIC / Power IC]       [RAM / Storage]        |
+|                                                  |
+|                [CPU / SoC]                       |
+|                                                  |
+|   [Charging IC]   [Coil L]   [Display Connector] |
+|                                                  |
+|   [USB / Charging Port]     [Camera Connector]   |
++--------------------------------------------------+
+
+Silk marking:
+R = Resistor
+C = Capacitor
+L = Coil / Inductor
+D = Diode
+U = Integrated Circuit (IC)
+Q = Transistor / MOSFET
+J ykn CN = Connector
+F = Fuse
+
+Hubachiisa: Fakkiin kun barnoota waliigalaa qofa. Bakki qaamolee fi silk model bilbilaa irratti hundaa'uun garaagarummaa qaba. Schematic ykn boardview model sirrii fayyadami. Fakkii kana akka schematic model tokkootti hin fayyadamin.`,
+
+
+boardmap:`MOTHERBOARD GRAPHICS — FAKKII WALIIGALAA
+
+Fakkii armaan gadii bakka qaamolee board irratti argaman fakkeenya waliigalaa agarsiisa. Board Samsung, Tecno, iPhone fi model biroo hundi wal fakkaatu miti.
+
+┌─────────────────────────────────────────────────────────┐
+│                    MOTHERBOARD                           │
+│                                                         │
+│  ┌──────────────┐       ┌────────────────────┐          │
+│  │ RF / Network │       │   CAMERA CONNECTOR │          │
+│  └──────────────┘       └────────────────────┘          │
+│                                                         │
+│  ┌──────────────┐       ┌────────────────────┐          │
+│  │ POWER IC     │       │ CPU / SoC          │          │
+│  │ PMIC         │       │ RAM / STORAGE      │          │
+│  └──────────────┘       └────────────────────┘          │
+│                                                         │
+│  ┌──────────────┐  ┌────────────┐  ┌─────────────────┐  │
+│  │ CHARGING IC  │  │ COIL (L)   │  │ DISPLAY CONNECT │  │
+│  └──────────────┘  └────────────┘  └─────────────────┘  │
+│                                                         │
+│  ┌──────────────┐       ┌────────────────────┐          │
+│  │ USB PORT     │       │ BATTERY CONNECTOR  │          │
+│  └──────────────┘       └────────────────────┘          │
+└─────────────────────────────────────────────────────────┘
+
+AKKAATTIIN BILBILA IRRATTIIN BOARD QORATU
+1. Model fi board code sirrii mirkaneessi.
+2. Board suuraa fuula lamaanii qulqullinaan kaasi.
+3. Battery fi charger irraa adda baasi.
+4. Connector, IC, coil fi component silk isaanii adda baasi.
+5. Schematic/boardview model sanaa waliin bakka isaanii mirkaneessi.
+
+Hubachiisa: Kun map barnootaa qofa; component location dhugaa model irratti hundaa'a. Fakkii kanaan qofa IC hin jijjiirin.`,
+shortflow:`SHORT CIRCUIT — TARTIIBA QORANNOO
+
+FLOWCHART
+
+[Bilbila hin banamu / current baay'ee fudhata]
+                 ↓
+[Charger fi battery irraa adda baasi]
+                 ↓
+[Ijaan ilaali: bishaan, corrosion, gubachuu?]
+                 ↓
+[Multimeter: resistance / diode mode]
+                 ↓
+[Ground fi power line qoradhu]
+                 ↓
+[Reading barreessi; schematic model sirrii ilaali]
+                 ↓
+[Short mirkanaa'e?]
+       ↙ Eeyyee              Lakki ↘
+[Area circuit adda baasi]    [Battery, key, rails fi boot sequence qoradhu]
+       ↓
+[Component tokko tokkoon qoradhu; sababaa mirkaneessi]
+       ↓
+[Repair booda short irra deebi'i qoradhu]
+
+BARBAACHISAA
+• Board humna irraa citee jiraachuu qaba yeroo resistance/continuity qorattu.
+• Beep qofti short mirkaneessa miti.
+• Capacitor tokko tokko circuit keessatti parallel waan ta'aniif beep yeroo gabaabaa dhageessisuu danda'u.
+• Voltage injection, current guddaa ykn component ho'isuun muuxannoo fi current limit sirrii malee hin godhin.
+• Battery li-ion hin short godhin; yoo baate, ho'ate ykn bocame hojii dhaabi.`,
+voltage:`DC VOLTAGE — INPUT FI OUTPUT
+
+DIAGRAM: POWER PATH WALIIGALAA
+
+[Battery]
+   │ VBAT / B+
+   ▼
+[Protection / Fuse / Filter]
+   │
+   ▼
+[PMIC / Power IC] ─────► [CPU / SoC rails]
+   │                    ├► [Memory rails]
+   │                    ├► [Display / camera rails]
+   │                    └► [Other circuits]
+   │
+   └── voltage output adda addaa (model irratti hundaa'a)
+
+CHARGING PATH WALIIGALAA
+[USB Charger] → [USB Port] → [Protection] → [Charging IC] → [Battery]
+
+AKKAATAA SAFARUU
+1. Schematic irratti ground fi test point sirrii adda baasi.
+2. Multimeter DC V mode irratti qopheessi.
+3. Black probe COM, red probe VΩ keessa kaa'i.
+4. Black probe ground irratti; red probe test point irratti kaa'i.
+5. Input fi output yeroo hojii sirrii keessatti safartee barreessi.
+6. Reading schematic fi operating condition waliin madaali.
+
+TABLE: MAAL SAFARUU?
+VBAT/B+ = Battery supply line
+USB VBUS = Charger input line
+PMIC input = Humna PMIC seenu
+PMIC outputs = Rails gara CPU, memory fi circuits biraatti
+
+Hubachiisa: Voltage lakkoofsi tokko model hundaaf hin taane. Schematic, board revision fi bilbila ON/OFF ta'uu irratti hundaa'a. Probe walitti hin tuqin; short uumuu irraa of eegi.`,
+icdiag:`IC FI CIRCUIT DIAGRAMS
+
+1. CHARGING CIRCUIT — WALIIGALAA
+[USB Port] → [ESD / Protection] → [Charging IC] → [Battery]
+                                      │
+                                      └→ [System Power / PMIC]
+
+2. BACKLIGHT CIRCUIT — LCD WALIIGALAA
+[Battery / Power Rail] → [Backlight Boost IC] → [Coil]
+                                             ↓
+                                      [Diode / Capacitor]
+                                             ↓
+                                      [LCD Backlight LEDs]
+
+3. SILK MARKINGS
+R = Resistor             C = Capacitor
+L = Coil / Inductor       D = Diode
+U = Integrated Circuit    Q = Transistor / MOSFET
+J / CN = Connector        F = Fuse
+TP = Test Point           GND = Ground
+
+4. IC QORANNOO
+• IC VIN: input supply seenu mirkaneessi.
+• IC GND: ground connection mirkaneessi.
+• IC EN: enable signal schematic irratti ilaali.
+• IC OUT: output rail fi load isaa qoradhu.
+• IC irratti voltage dhabamuun IC balleesse jechuu qofa miti; input, enable, short downstream fi control signal qoradhu.
+
+Hubachiisa: Pin number, voltage fi circuit design IC/model irratti hundaa'a. Datasheet ykn schematic sirrii malee pin irratti voltage tilmaamaan hin galchin.`,
+
+q:`GAAFFILEE OF-QORANNOO
+
+1. Hardware jechuun maal jechuudha?
+2. Android maal dha?
+3. Battery fi Screen garee kami keessa jiru?
+4. Mobaayilaan logo irratti dhaabbachuun rakkoo maalii ta'uu danda'a?
+5. Motherboard jechuun maal jechuudha?
+6. Power IC hojii maalii qaba?
+7. Charging IC fi Charging Port garaagarummaan isaanii maal dha?
+8. Coil fi diode maalif fayyadu?
+9. Screen irratti suuraan jiraatee ifni yoo hin jirre, qaamolee kam qoratta?
+10. Maaliif qaama tokko jijjiiruu dura rakkoo isaa mirkaneessuun barbaachisaa dha?
+11. Multimeter continuity mode yoom fayyadamta?
+12. Board irratti short qorachuu dura maal gochuu qabda?
+13. Coil irratti beep argachuun short mirkaneessaa?
+14. Backlight maal dha?
+15. Silk C, R, L fi U maal bakka bu'u?
+16. Maaliif schematic model sirrii barbaachisa?
+17. Charging path tartiiba isaa barreessi?`
+};
+function show(k){
+document.getElementById('app').innerHTML='<button class="back" onclick="home()">← Deebi\'i</button><article></article>';
+ document.querySelector('#app article').textContent=data[k];
+}
+function home(){location.reload()}
+</script>
+</body></html>
